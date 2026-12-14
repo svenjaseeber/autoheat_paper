@@ -2,8 +2,8 @@
 
 Code and data for *Anthropogenic climate change made more than 90% of heatwaves in the last decade more likely*
 
-> *[authors, journal, year, DOI — to be added]*  
-> Archived version: *[Zenodo DOI — to be added]*
+*Svenja Seeber, Dominik L. Schumacher, Yann Quilcaille, Sonie I. Seneviratne, submitted to Nature Climate Change*  
+Archived version: *[Zenodo DOI — to be added]*
 
 The code detects heatwaves in ERA5 (1980–2025) as connected space–time objects,
 characterises them (duration, area, heat volume, population exposure), validates
@@ -164,7 +164,7 @@ bash preprocessing/gmst_ts.sh
 bash preprocessing/precompute_picontrol_baselines.sh
 
 # 1. ClimWIP metrics (optional: the results are included in data/model_weighting;
-#    delete those files to recompute them; needs xskillscore)
+#    delete those files to recompute them)
 bash model_weighting/run_all_regions.sh
 
 # 2. detection, attribution, bootstrap (attention, can take several days!)
@@ -187,7 +187,7 @@ python src/compute_indices.py --source era5 --start 1980 --end 2025 --workers 4
 # 6. figures
 jupyter lab notebooks/paper_figures.ipynb
 
-# 7. (authors) refresh the precomputed files shipped with the repository
+# 7. optional: to refresh the precomputed files shipped with the repository
 python src/build_precomputed.py
 ```
 
@@ -222,6 +222,7 @@ python src/build_precomputed.py
 ## Credits
 
 - ClimWIP model weighting: Brunner et al. (2020), *Earth Syst. Dynam.*, doi:10.5194/esd-11-995-2020.
+  
   `model_weighting_gof.py::calculate_weights_data` follows ESMValTool's ClimWIP implementation.
 - `src/functions_Yann.py` and the EM-DAT event geometries: Yann Quilcaille.
 
