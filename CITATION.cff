@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "AutoHeat: code and data for 'Anthropogenic climate change made more than 90% of heatwaves in the last decade more likely'"
+type: software
+authors:
+  - family-names: Seeber
+    given-names: Svenja
+    affiliation: "Institute for Atmospheric and Climate Science, ETH Zurich"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+license: BSD-3-Clause
+version: 1.0.0
+keywords:
+  - heatwaves
+  - extreme event attribution
+  - climate change
+  - ERA5
+  - CMIP6
+  - population exposure
+# doi: 10.5281/zenodo.XXXXXXX            (Zenodo concept DOI, after the first release)
+# preferred-citation: the paper, once published

@@ -1,0 +1,18 @@
+{
+  "title": "AutoHeat: code and data for 'Anthropogenic climate change made more than 90% of heatwaves in the last decade more likely'",
+  "upload_type": "software",
+  "description": "<p>Code and precomputed intermediate data to detect heatwaves in ERA5 (1980–2025) as space–time objects, quantify their heat volume and population exposure, validate the detection against EM-DAT, and attribute every event to anthropogenic climate change with non-stationary extreme-value fits in ERA5 and CMIP6. The notebook <code>notebooks/paper_figures.ipynb</code> reproduces all figures and numbers of the paper from the precomputed files in <code>data/precomputed/</code>.</p>",
+  "license": "BSD-3-Clause",
+  "access_right": "open",
+  "creators": [
+    {"name": "Seeber, Svenja", "affiliation": "Institute for Atmospheric and Climate Science, ETH Zurich"}
+  ],
+  "keywords": ["heatwaves", "extreme event attribution", "climate change", "heat volume", "population exposure", "ERA5", "CMIP6", "EM-DAT"],
+  "grants": [
+    {"id": "10.13039/501100001711::51AU-0_229306"},
+    {"id": "10.13039/501100000780::101137682"},
+    {"id": "10.13039/501100000780::101081369"},
+    {"id": "10.13039/501100000780::101003469"}
+  ],
+  "notes": "This research was supported by the NCCR CLIM+, funded by the Swiss National Science Foundation (grant no. 51AU-0_229306). The project has also received funding from the European Union's Horizon 2020 and Horizon Europe research and innovation programmes under grant agreements 101137682 (AI4PEX project), 101081369 (SPARCCLE project) and 101003469 (XAIDA project)."
+}

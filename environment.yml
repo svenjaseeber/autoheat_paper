@@ -1,0 +1,33 @@
+# Python environment for the AutoHeat code.
+# Versions are those of the environment the paper results were produced with
+# (IAC ETH Zurich "iacpy3_2025"). Newer versions will most likely work too.
+#   conda env create -f environment.yml && conda activate autoheat
+# Command-line tools used by preprocessing/: cdo (1.9.x) and nco (ncwa).
+name: autoheat
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.3.4
+  - pandas=2.3.3
+  - xarray=2025.10.1
+  - scipy=1.16.3
+  - statsmodels=0.14.5
+  - netcdf4=1.7.3
+  - cftime=1.6.5
+  - dask=2025.11.0
+  - pyarrow=22.0.0
+  - geopandas=1.1.1
+  - shapely=2.1.2
+  - regionmask=0.13.0
+  - pooch=1.8.2
+  - psutil=7.1.3
+  - openpyxl=3.1.5
+  - matplotlib=3.10.7
+  - cartopy=0.25.0
+  - seaborn=0.13.2
+  - jupyterlab
+  - ipykernel
+  - xskillscore          # only model_weighting/main.py (was run with xskillscore 0.0.26)
+  - cdo
+  - nco
